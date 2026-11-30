@@ -8,6 +8,12 @@ La aplicación detecta personas en el fotograma, segmenta sus prendas y muestra 
 
 [Arquitectura](#arquitectura) · [Demo local](#ejecutar-en-windows) · [Experimentos](notebooks/README.md) · [Equipo](#equipo)
 
+## Ejemplo de segmentación
+
+![Tres paneles: imagen original, máscara de referencia y predicción del modelo superpuesta](docs/segmentacion-ejemplo.webp)
+
+*Resultado de un notebook de experimentación. De izquierda a derecha se muestran la imagen original, la anotación de referencia y la predicción del modelo. Los colores distinguen prendas superiores, prendas inferiores, calzado y cuerpo.*
+
 ## Arquitectura
 
 ```mermaid
